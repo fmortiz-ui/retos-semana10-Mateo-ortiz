@@ -1,5 +1,3 @@
-
-
 export async function obtenerProducto(url) {
   const respuesta = await fetch(url);
   if (!respuesta.ok) {
